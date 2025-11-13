@@ -1,0 +1,195 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perplexity — Conversational AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="A sleek, accessible redesign of a ChatGPT-style web app. HTML + CSS only, responsive and ready for competition." />
+</head>
+
+<body>
+    <!-- Nav is fixed so it remains while sections scroll -->
+    <nav class="nav">
+        <div class="nav-left">
+            <img class="logoP" src="./perplexitylogo.png" alt="">
+            <div class="brand">
+                <strong>Perplexity</strong>
+                <small>conversational ai</small>
+            </div>
+        </div>
+        <ul class="nav-links" role="menubar">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a class="cta" href="#">Get started</a></li>
+        </ul>
+    </nav>
+
+    <!-- sections wrapper: full-page sections with scroll-snap -->
+    <div class="sections" tabindex="0">
+
+        <section id="hero" class="section hero">
+            <div class="page">
+                <header class="hero-inner">
+                    <div class="hero-left">
+                        <h1>Ask <i style="font-weight: 300; font-family:cursive; ">anything</i>. Create everything.</h1>
+                        <p class="lead">Perplexity blends clarity and creativity — a modern chat interface to write,
+                            learn, and build faster.</p>
+
+                        <form class="search" role="search" aria-label="Start a conversation">
+                            <label for="query" class="sr-only">Ask Perplexity</label>
+                            <input  id="query" name="query" type="text"
+                                placeholder="Type a question, paste a prompt, or try: ‘Plan a 3-day trip to Goa’"
+                                autocomplete="off">
+                            <button>Send</button>
+                        </form>
+
+                        <div class="examples" aria-hidden="false">
+                            <strong>Try:</strong>
+                            <button>Summarize this article</button>
+                            <button>Write a professional email</button>
+                            <button>Explain recursion simply</button>
+                        </div>
+
+                        <div class="trust">
+                            <span>Trusted by:</span>
+                            <div class="logos">
+                                <div class="logo-chip">Edu</div>
+                                <div class="logo-chip">Design</div>
+                                <div class="logo-chip">Research</div>
+                                <div class="logo-chip">Startups</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="hero-right" aria-hidden="true">
+                        <div class="chat-mock">
+                            <div class="chat-header">New conversation</div>
+                            <div class="chat-body">
+                                <div class="bubble bot">Hi — I’m Perplexity. What would you like to build today?</div>
+                                <div class="bubble user">Help me write a short message to my professor about missing
+                                    class.</div>
+                                <div class="bubble bot">Sure — what tone should I use?</div>
+                            </div>
+                            <div class="chat-input">
+                                <input placeholder="Type a message..." aria-label="Chat input" />
+                                <button aria-hidden="true">➤</button>
+                            </div>
+                        </div>
+                    </aside>
+                </header>
+            </div>
+        </section>
+
+        <section id="features" class="section features">
+            <div class="page">
+                <h2 style="margin-bottom: 80px; color:white; font-size: 40px; font-weight: 500;"><i>Features designed for clarity</i></h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Context-aware replies</h3>
+                        <p>Perplexity remembers context across the conversation and gives concise answers with
+                            citations.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Templates & prompts</h3>
+                        <p>Built-in templates for emails, code, lesson plans and creative writing — fast and reliable.
+                        </p>
+                    </article>
+                    <article class="card">
+                        <h3>Privacy-first</h3>
+                        <p>Local-first UI with clear privacy controls and exportable chat histories.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Multimodal-ready</h3>
+                        <p>Design that easily extends to images, file uploads, and voice in future iterations.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="how" class="section how">
+            <div class="page">
+                <h2><i>How it works</i></h2>
+                <ol>
+                    <li><strong>Ask:</strong> Type a question or paste text.</li>
+                    <li><strong>Refine:</strong> Use prompts, set tone, or request formats.</li>
+                    <li><strong>Export:</strong> Copy, download, or save to your workspace.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="pricing" class="section pricing">
+            <div class="page">
+                <h2>Pricing</h2>
+                <div class="plans">
+                    <div class="plan">
+                        <h3>Free</h3>
+                        <p class="price">$0</p>
+                        <ul>
+                            <li>Basic chat</li>
+                            <li>100 messages / month</li>
+                            <li>Community support</li>
+                        </ul>
+                        <a class="btn-outline" href="#">Start free</a>
+                    </div>
+                    <div class="plan best">
+                        <div class="ribbon">Most Popular</div>
+                        <h3>Pro</h3>
+                        <p class="price">$12 / mo</p>
+                        <ul>
+                            <li>Priority responses</li>
+                            <li>Unlimited messages</li>
+                            <li>Custom templates</li>
+                        </ul>
+                        <a class="btn" href="#">Get Pro</a>
+                    </div>
+                    <div class="plan">
+                        <h3>Enterprise</h3>
+                        <p class="price">Custom</p>
+                        <ul>
+                            <li>SAML SSO</li>
+                            <li>Priority onboarding</li>
+                            <li>Dedicated support</li>
+                        </ul>
+                        <a class="btn-outline" href="#">Contact sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="footer" class="section footer">
+            <footer class="site-footer page">
+                <div class="foot-left">
+                    <strong class="ftrp">Perplexity</strong>
+                    <p>Made with 🤍 — accessible, fast, and beautiful.</p>
+                </div>
+                <div class="foot-right">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Contact</a>
+                </div>
+            </footer>
+        </section>
+
+    </div>
+
+    <script>
+        // small JS for keyboard accessibility: arrow keys to navigate sections
+        (function () {
+            const container = document.querySelector('.sections');
+            if (!container) return;
+            container.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowDown') container.scrollBy({ top: window.innerHeight, behavior: 'smooth' });
+                if (e.key === 'ArrowUp') container.scrollBy({ top: -window.innerHeight, behavior: 'smooth' });
+            });
+        })();
+    </script>
+</body>
+
+</html>
